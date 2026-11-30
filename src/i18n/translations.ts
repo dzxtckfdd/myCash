@@ -1,0 +1,340 @@
+import { Category, LanguageCode } from '@/src/types/models';
+
+export const translations = {
+  ru: {
+    // Tabs
+    tab_home: 'Главная',
+    tab_analytics: 'Аналитика',
+    tab_history: 'История',
+    tab_settings: 'Настройки',
+
+    // Common
+    balance: 'Баланс',
+    income: 'Доходы',
+    expense: 'Расходы',
+    all: 'Все',
+    cancel: 'Отмена',
+    save: 'Сохранить',
+    delete: 'Удалить',
+    edit: 'Изменить',
+    add: 'Добавить',
+    today: 'Сегодня',
+    yesterday: 'Вчера',
+    no_data: 'Нет операций за выбранный период',
+    recent_transactions: 'Последние операции',
+    see_all: 'Вся история',
+    total: 'Итого',
+    operations_count: 'операций',
+
+    // Periods
+    period_day: 'День',
+    period_week: 'Неделя',
+    period_month: 'Месяц',
+    period_year: 'Год',
+    period_custom: 'Период',
+    from_date: 'С',
+    to_date: 'По',
+
+    // Modal
+    new_transaction: 'Новая операция',
+    edit_transaction: 'Редактировать',
+    type_expense: 'Расход',
+    type_income: 'Доход',
+    amount_placeholder: '0.00',
+    category_label: 'Категория',
+    date_label: 'Дата',
+    note_label: 'Заметка',
+    note_placeholder: 'Комментарий (необязательно)',
+    invalid_amount: 'Введите сумму больше 0',
+    select_category: 'Выберите категорию',
+    delete_transaction_title: 'Удалить операцию?',
+    delete_transaction_msg: 'Это действие нельзя отменить.',
+
+    // Analytics
+    by_categories: 'По категориям',
+    dynamics: 'Динамика',
+    top_categories: 'Категории',
+    comparison: 'Доходы и расходы',
+    no_chart_data: 'Недостаточно данных для графика',
+
+    // History
+    search_placeholder: 'Поиск по заметке или категории...',
+    filter_category: 'Категория',
+    all_categories: 'Все категории',
+
+    // Settings
+    currency_section: 'Валюта',
+    language_section: 'Язык интерфейса',
+    theme_section: 'Тема оформления',
+    theme_system: 'Системная',
+    theme_light: 'Светлая',
+    theme_dark: 'Тёмная',
+    theme_emerald: 'Изумруд',
+    theme_rose: 'Нежно-розовая',
+    theme_ocean: 'Океан',
+    theme_sunset: 'Закат',
+    theme_lavender: 'Лаванда',
+    categories_section: 'Категории',
+    add_category: 'Добавить категорию',
+    new_category_name: 'Название категории',
+    choose_icon: 'Иконка',
+    choose_color: 'Цвет',
+    category_in_use_title: 'Нельзя удалить',
+    category_in_use_msg: 'По этой категории уже есть операции.',
+    data_section: 'Данные и резервная копия',
+    export_csv: 'Экспорт в CSV',
+    seed_demo: 'Загрузить демо-данные',
+    seed_demo_done: 'Демо-данные добавлены',
+    clear_data: 'Удалить все операции',
+        clear_data_title: 'Удалить все операции?',
+    clear_data_msg: 'Все доходы и расходы будут удалены с устройства. Категории сохранятся.',
+    clear_data_confirm_btn: 'Да, удалить всё',
+    clear_data_done: 'Все операции удалены',
+    local_storage_note: 'Все данные хранятся локально на вашем устройстве.',
+
+    // Default categories
+    cat_groceries: 'Продукты',
+    cat_cafe: 'Кафе и рестораны',
+    cat_transport: 'Транспорт',
+    cat_housing: 'Жильё и ЖКУ',
+    cat_health: 'Здоровье',
+    cat_shopping: 'Покупки',
+    cat_entertainment: 'Развлечения',
+    cat_telecom: 'Связь и интернет',
+    cat_other_expense: 'Другое',
+    cat_salary: 'Зарплата',
+    cat_freelance: 'Фриланс',
+    cat_gifts: 'Подарки',
+    cat_cashback: 'Кэшбэк и проценты',
+    cat_other_income: 'Другое',
+  },
+
+  be: {
+    // Tabs
+    tab_home: 'Галоўная',
+    tab_analytics: 'Аналітыка',
+    tab_history: 'Гісторыя',
+    tab_settings: 'Налады',
+
+    // Common
+    balance: 'Баланс',
+    income: 'Даходы',
+    expense: 'Выдаткі',
+    all: 'Усе',
+    cancel: 'Адмена',
+    save: 'Захаваць',
+    delete: 'Выдаліць',
+    edit: 'Змяніць',
+    add: 'Дадаць',
+    today: 'Сёння',
+    yesterday: 'Учора',
+    no_data: 'Няма аперацый за выбраны перыяд',
+    recent_transactions: 'Апошнія аперацыі',
+    see_all: 'Уся гісторыя',
+    total: 'Усяго',
+    operations_count: 'аперацый',
+
+    // Periods
+    period_day: 'Дзень',
+    period_week: 'Тыдзень',
+    period_month: 'Месяц',
+    period_year: 'Год',
+    period_custom: 'Перыяд',
+    from_date: 'З',
+    to_date: 'Па',
+
+    // Modal
+    new_transaction: 'Новая аперацыя',
+    edit_transaction: 'Рэдагаваць',
+    type_expense: 'Выдатак',
+    type_income: 'Даход',
+    amount_placeholder: '0.00',
+    category_label: 'Катэгорыя',
+    date_label: 'Дата',
+    note_label: 'Нататка',
+    note_placeholder: 'Каментарый (неабавязкова)',
+    invalid_amount: 'Увядзіце суму большую за 0',
+    select_category: 'Выберыце катэгорыю',
+    delete_transaction_title: 'Выдаліць аперацыю?',
+    delete_transaction_msg: 'Гэта дзеянне нельга адмяніць.',
+
+    // Analytics
+    by_categories: 'Па катэгорыях',
+    dynamics: 'Дынаміка',
+    top_categories: 'Катэгорыі',
+    comparison: 'Даходы і выдаткі',
+    no_chart_data: 'Недастаткова даных для графіка',
+
+    // History
+    search_placeholder: 'Пошук па нататцы або катэгорыі...',
+    filter_category: 'Катэгорыя',
+    all_categories: 'Усе катэгорыі',
+
+    // Settings
+    currency_section: 'Валюта',
+    language_section: 'Мова інтэрфейсу',
+    theme_section: 'Тэма афармлення',
+    theme_system: 'Сістэмная',
+    theme_light: 'Светлая',
+    theme_dark: 'Цёмная',
+    theme_emerald: 'Смарагд',
+    theme_rose: 'Пяшчотна-ружовая',
+    theme_ocean: 'Акіян',
+    theme_sunset: 'Закат',
+    theme_lavender: 'Лаванда',
+    categories_section: 'Катэгорыі',
+    add_category: 'Дадаць катэгорыю',
+    new_category_name: 'Назва катэгорыі',
+    choose_icon: 'Іконка',
+    choose_color: 'Колер',
+    category_in_use_title: 'Нельга выдаліць',
+    category_in_use_msg: 'Па гэтай катэгорыі ўжо ёсць аперацыі.',
+    data_section: 'Даныя і рэзервовая копія',
+    export_csv: 'Экспарт у CSV',
+    seed_demo: 'Загрузіць дэма-даныя',
+    seed_demo_done: 'Дэма-даныя дададзены',
+    clear_data: 'Выдаліць усе аперацыі',
+    clear_data_title: 'Выдаліць усе аперацыі?',
+    clear_data_msg: 'Усе даходы і выдаткі будуць выдалены з прылады. Катэгорыі захаваюцца.',
+    clear_data_confirm_btn: 'Так, выдаліць усё',
+    clear_data_done: 'Усе аперацыі выдалены',
+    local_storage_note: 'Усе даныя захоўваюцца лакальна на вашай прыладзе.',
+
+    // Default categories
+    cat_groceries: 'Прадукты',
+    cat_cafe: 'Кафэ і рэстараны',
+    cat_transport: 'Транспарт',
+    cat_housing: 'Жыллё і ЖКП',
+    cat_health: 'Здароўе',
+    cat_shopping: 'Пакупкі',
+    cat_entertainment: 'Забавы',
+    cat_telecom: 'Сувязь і інтэрнэт',
+    cat_other_expense: 'Іншае',
+    cat_salary: 'Заробак',
+    cat_freelance: 'Фрыланс',
+    cat_gifts: 'Падарункі',
+    cat_cashback: 'Кэшбэк і працэнты',
+    cat_other_income: 'Іншае',
+  },
+
+  en: {
+    // Tabs
+    tab_home: 'Home',
+    tab_analytics: 'Analytics',
+    tab_history: 'History',
+    tab_settings: 'Settings',
+
+    // Common
+    balance: 'Balance',
+    income: 'Income',
+    expense: 'Expenses',
+    all: 'All',
+    cancel: 'Cancel',
+    save: 'Save',
+    delete: 'Delete',
+    edit: 'Edit',
+    add: 'Add',
+    today: 'Today',
+    yesterday: 'Yesterday',
+    no_data: 'No transactions for this period',
+    recent_transactions: 'Recent transactions',
+    see_all: 'See all',
+    total: 'Total',
+    operations_count: 'items',
+
+    // Periods
+    period_day: 'Day',
+    period_week: 'Week',
+    period_month: 'Month',
+    period_year: 'Year',
+    period_custom: 'Custom',
+    from_date: 'From',
+    to_date: 'To',
+
+    // Modal
+    new_transaction: 'New transaction',
+    edit_transaction: 'Edit transaction',
+    type_expense: 'Expense',
+    type_income: 'Income',
+    amount_placeholder: '0.00',
+    category_label: 'Category',
+    date_label: 'Date',
+    note_label: 'Note',
+    note_placeholder: 'Note (optional)',
+    invalid_amount: 'Enter an amount greater than 0',
+    select_category: 'Select a category',
+    delete_transaction_title: 'Delete transaction?',
+    delete_transaction_msg: 'This action cannot be undone.',
+
+    // Analytics
+    by_categories: 'By category',
+    dynamics: 'Trend',
+    top_categories: 'Categories',
+    comparison: 'Income vs Expenses',
+    no_chart_data: 'Not enough data to display chart',
+
+    // History
+    search_placeholder: 'Search by note or category...',
+    filter_category: 'Category',
+    all_categories: 'All categories',
+
+    // Settings
+    currency_section: 'Currency',
+    language_section: 'Language',
+    theme_section: 'Appearance',
+    theme_system: 'System',
+    theme_light: 'Light',
+    theme_dark: 'Dark',
+    theme_emerald: 'Emerald',
+    theme_rose: 'Soft Pink',
+    theme_ocean: 'Ocean',
+    theme_sunset: 'Sunset',
+    theme_lavender: 'Lavender',
+    categories_section: 'Categories',
+    add_category: 'Add category',
+    new_category_name: 'Category name',
+    choose_icon: 'Icon',
+    choose_color: 'Color',
+    category_in_use_title: 'Cannot delete',
+    category_in_use_msg: 'This category is already used by existing transactions.',
+    data_section: 'Data & Backup',
+    export_csv: 'Export to CSV',
+    seed_demo: 'Load demo data',
+    seed_demo_done: 'Demo data loaded',
+    clear_data: 'Delete all transactions',
+    clear_data_title: 'Delete all transactions?',
+    clear_data_msg: 'All income and expenses will be removed from this device. Categories will remain.',
+    clear_data_confirm_btn: 'Yes, delete all',
+    clear_data_done: 'All transactions deleted',
+    local_storage_note: 'All data is stored locally on your device.',
+
+    // Default categories
+    cat_groceries: 'Groceries',
+    cat_cafe: 'Cafes & Dining',
+    cat_transport: 'Transport',
+    cat_housing: 'Housing & Utilities',
+    cat_health: 'Health',
+    cat_shopping: 'Shopping',
+    cat_entertainment: 'Entertainment',
+    cat_telecom: 'Phone & Internet',
+    cat_other_expense: 'Other',
+    cat_salary: 'Salary',
+    cat_freelance: 'Freelance',
+    cat_gifts: 'Gifts',
+    cat_cashback: 'Cashback & Interest',
+    cat_other_income: 'Other',
+  },
+} as const;
+
+export type TranslationKey = keyof typeof translations.ru;
+
+export function translate(lang: LanguageCode, key: TranslationKey): string {
+  return translations[lang][key] ?? translations.ru[key];
+}
+
+export function getCategoryLabel(category: Category, lang: LanguageCode): string {
+  if (category.i18nKey && category.i18nKey in translations[lang]) {
+    return translations[lang][category.i18nKey as TranslationKey];
+  }
+  return category.name;
+}
